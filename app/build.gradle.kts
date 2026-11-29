@@ -56,6 +56,9 @@ dependencies {
     // Firebase BoM y Realtime Database
     implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
     implementation("com.google.firebase:firebase-database")
+    implementation("com.google.firebase:firebase-analytics")
+    implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.firebase:firebase-firestore")
 
     // UI estándar (si no las tienes ya)
     implementation("androidx.recyclerview:recyclerview:1.3.2")
