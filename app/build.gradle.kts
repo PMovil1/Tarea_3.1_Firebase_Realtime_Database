@@ -54,7 +54,7 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.tooling)
 
     // Firebase BoM y Realtime Database
-    implementation(platform("com.google.firebase:firebase-bom:33.7.0"))
+    implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
     implementation("com.google.firebase:firebase-database")
 
     // UI estándar (si no las tienes ya)
