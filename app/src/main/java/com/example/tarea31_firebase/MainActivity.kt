@@ -12,10 +12,17 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.tarea31_firebase.ui.theme.Tarea31_FirebaseTheme
+import com.google.firebase.database.DatabaseReference
+import com.google.firebase.database.FirebaseDatabase
 
 class MainActivity : ComponentActivity() {
+    private lateinit var empleadosRef: DatabaseReference
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        empleadosRef = FirebaseDatabase
+            .getInstance("https://tarea-3-1-firebase-rtdatabase-default-rtdb.firebaseio.com")
+            .getReference("empleados")
         enableEdgeToEdge()
         setContent {
             Tarea31_FirebaseTheme {
